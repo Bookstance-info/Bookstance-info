@@ -13,3 +13,8 @@
 ![Static Badge](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/Pinata-6E56CF?logo=pinata&logoColor=white)
+![Static Badge](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![Static Badge](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Static Badge](https://img.shields.io/badge/Hackintosh-000000?logo=apple&logoColor=white)
+![Static Badge](https://img.shields.io/badge/OpenCore-333333?logo=apple&logoColor=white)
