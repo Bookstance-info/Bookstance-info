@@ -5,4 +5,4 @@
 
 
 ## I deal with
-![Static Badge](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white&style=plastic)
+![Static Badge](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white&style=social)
