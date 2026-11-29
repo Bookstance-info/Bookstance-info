@@ -21,3 +21,6 @@
 ![Static Badge](https://img.shields.io/badge/Clover_Bootloader-2E8B57?logo=apple&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/QEMU-FF6600?logo=qemu&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/Nintendo_Wii-8B8B8B?logo=nintendo&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Base-0052FF?logo=coinbase&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Base_Network-0052FF?logo=ethereum&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Ethereum-3C3C3D?logo=ethereum&logoColor=white)
