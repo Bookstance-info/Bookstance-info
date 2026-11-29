@@ -18,3 +18,6 @@
 ![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Static Badge](https://img.shields.io/badge/Hackintosh-000000?logo=apple&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/OpenCore-333333?logo=apple&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Clover_Bootloader-2E8B57?logo=apple&logoColor=white)
+![Static Badge](https://img.shields.io/badge/QEMU-FF6600?logo=qemu&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Nintendo_Wii-8B8B8B?logo=nintendo&logoColor=white)
