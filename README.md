@@ -5,4 +5,8 @@
 
 
 ## I deal with
-![Static Badge](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white&style=social)
+![Static Badge](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Ethereum-3C3C3D?logo=ethereum&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Web3.js-F16822?logo=web3dotjs&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Foundry-000000?logo=foundry&logoColor=white)
+![Static Badge](https://img.shields.io/badge/IPFS-65C2CB?logo=ipfs&logoColor=white)
