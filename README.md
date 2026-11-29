@@ -10,3 +10,6 @@
 ![Static Badge](https://img.shields.io/badge/Web3.js-F16822?logo=web3dotjs&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/Foundry-000000?logo=foundry&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/IPFS-65C2CB?logo=ipfs&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Pinata-6E56CF?logo=pinata&logoColor=white)
