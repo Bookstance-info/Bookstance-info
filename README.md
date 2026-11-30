@@ -3,6 +3,9 @@
 ### Writings & Notes
 * **2026.11** — [After quitting the Korean SAT; my feelings](https://gist.github.com/Bookstance-info/ecad1d1e3fa8637d989ffc3c3f533db3)
 
+### Recording
+[basescan](https://basescan.org/address/0x44527C7f399aF80F2CbB61616Ff0bc7060589a8b)
+
 
 ## I deal with
 ![Static Badge](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white)
